@@ -995,3 +995,40 @@ section.poster-list.-p230.-single {
 .extras-cast-watched.-has-watched svg {
 	color: var(--theme-brand-green-content-color);
 }
+
+.extras-hours-control {
+	margin-top: 3px;
+	font-size: 11px;
+	line-height: 1;
+}
+.extras-hours-button,
+.extras-hours-progress {
+	color: #9ab;
+	font: inherit;
+	white-space: nowrap;
+}
+.extras-hours-button {
+	padding: 0;
+	border: 0;
+	background: none;
+	cursor: pointer;
+}
+.extras-hours-button:hover {
+	color: #00c030;
+}
+.extras-hours-progress::before {
+	content: '';
+	display: inline-block;
+	box-sizing: border-box;
+	width: 11px;
+	height: 11px;
+	margin-right: 4px;
+	border: 2px solid #456;
+	border-top-color: #00c030;
+	border-radius: 50%;
+	vertical-align: -1px;
+	animation: extras-hours-spin .7s linear infinite;
+}
+@keyframes extras-hours-spin {
+	to { transform: rotate(360deg); }
+}
