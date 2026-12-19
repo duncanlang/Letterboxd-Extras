@@ -996,6 +996,12 @@ section.poster-list.-p230.-single {
 	color: var(--theme-brand-green-content-color);
 }
 
+/* Letterboxd only stacks the value and label inside links with an href, which this stat doesn't have */
+.extras-hours-stat a {
+	display: inherit;
+	flex-direction: inherit;
+	row-gap: inherit;
+}
 .extras-hours-control {
 	margin-top: 3px;
 	font-size: 11px;
