@@ -179,6 +179,7 @@ async function InitDefaultSettings() {
     if (options['cast-extras-enabled'] == null) options['cast-extras-enabled'] = true;
     if (options['cast-extras-seen-count'] == null) options['cast-extras-seen-count'] = true;
     if (options['cast-extras-photos'] == null) options['cast-extras-photos'] = true;
+    if (options['hours-watched-enabled'] == null) options['hours-watched-enabled'] = true;
 
     // Default disabled settings
     if (options['rt-default-view'] == null) options['rt-default-view'] = "hide";

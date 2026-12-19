@@ -6,6 +6,7 @@ import { MubiHelper} from './helpers/MubiHelper';
 import { FilmAffinityHelper } from './helpers/FilmAffinityHelper';
 import { LetterboxdPerson } from './letterboxd-person';
 import { LetterboxdGeneral } from './letterboxd-general';
+import { LetterboxdProfile } from './letterboxd-profile';
 import { KinopoiskHelper } from './helpers/KinopoiskHelper';
 import { SimklHelper } from './helpers/SimklHelper';
 import { MyAnimeListHelper } from './helpers/MyAnimeListHelper';
@@ -4493,6 +4494,7 @@ const defaultArgs = [letterboxd.storage, letterboxd.helpers, letterboxd.overview
 const moduleConfigs = [
 	{ class: LetterboxdPerson, target: letterboxd, property: 'person', args: [letterboxd.wiki] },
 	{ class: LetterboxdGeneral, target: letterboxd, property: 'general', args: [] },
+	{ class: LetterboxdProfile, target: letterboxd, property: 'profile', args: [] },
 	{ class: AnilistHelper, target: letterboxd.overview, property: 'anilistHelper', args: [letterboxd.overview.ratingsSuffix] },
 	{ class: MubiHelper, target: letterboxd.overview, property: 'mubiHelper', args: [] },
 	{ class: FilmAffinityHelper, target: letterboxd.overview, property: 'filmAffinityHelper', args: [] },
@@ -4560,6 +4562,7 @@ const observer = new MutationObserver(() => {
 		}
 		else {
 			letterboxd.general.init();
+			letterboxd.profile.init();
 		}
 	}
 });
